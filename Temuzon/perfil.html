@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Mi Perfil - Temuzon</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-row">
+      <a href="index.html" class="logo">TEMUZON</a>
+      <a href="carrito.html" class="btn btn-ghost">🛒 <span id="cartCount">0</span></a>
+    </div>
+  </header>
+  <main class="wrap" style="padding:40px 0;">
+    <div class="card" style="max-width:600px; margin:0 auto; padding:30px;">
+      <h2>Editar Perfil</h2>
+      <form id="form-profile">
+        <div class="form-group">
+          <label>Nombre</label>
+          <input type="text" id="name" required>
+        </div>
+        <div class="form-group">
+          <label>Correo (No editable)</label>
+          <input type="email" id="email" disabled style="background:#eee;">
+        </div>
+        <div class="form-group">
+          <label>Teléfono</label>
+          <input type="tel" id="phone">
+        </div>
+        <div class="form-group">
+          <label>Dirección</label>
+          <input type="text" id="address">
+        </div>
+        <div style="display:flex; gap:10px; margin-top:20px;">
+            <button type="button" id="cancelBtn" class="btn btn-ghost" style="color:var(--danger)">Cerrar Sesión</button>
+            <button type="submit" class="btn btn-primary" style="flex:1;">Guardar Cambios</button>
+        </div>
+      </form>
+    </div>
+  </main>
+  <script src="data.js"></script>
+  <script src="funcionalidades.js"></script>
+</body>
+</html>

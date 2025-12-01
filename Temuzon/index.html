@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Temuzon — Tienda</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-row">
+      <a href="index.html" class="logo">TEMUZON</a>
+      <form class="search" id="form-busqueda" role="search">
+        <input type="search" id="q" placeholder="Buscar..." />
+        <button type="submit" class="btn btn-accent">🔍</button>
+      </form>
+      <nav class="actions">
+        <a href="login.html" class="btn btn-ghost">👤 Login</a>
+        <a href="carrito.html" class="btn btn-ghost">🛒 <span id="cartCount" class="pill">0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero wrap">
+    <div class="hero-card">
+      <div class="hero-text">
+        <h1>Componentes</h1>
+        <p>Actualiza tu PC hoy</p>
+      </div>
+    </div>
+  </section>
+
+  <main class="wrap">
+    <section class="section">
+      <h2 class="section-title">Destacados</h2>
+      <div id="grid-destacados" class="grid"></div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Top en redes</h2>
+      <div class="carousel" data-carousel>
+        <button class="nav prev" data-prev>‹</button>
+        <div class="viewport">
+          <div class="track"></div>
+        </div>
+        <button class="nav next" data-next>›</button>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Recién llegados</h2>
+      <div id="grid-nuevos" class="grid"></div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Sugeridos para ti</h2>
+      <div id="grid-sugeridos" class="carousel track" style="display:flex; overflow-x:auto; gap:20px; padding-bottom:10px;"></div>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <p>© 2025 TEMUZON</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="funcionalidades.js"></script>
+</body>
+</html>
